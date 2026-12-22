@@ -1,0 +1,4 @@
+RewriteEngine On
+
+RewriteRule ^artikel/?$ index.php?page=artikel [L]
+RewriteRule ^artikel/tambah/?$ index.php?page=tambah [L]
