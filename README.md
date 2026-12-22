@@ -93,17 +93,5 @@ Lab10Web/
 | `database/praktikum13.sql` | Membuat database/tabel dan memasukkan data contoh. |
 | `config.php` | Konfigurasi koneksi database. |
 
-## 8. Bukti screenshot
-Urutan screenshot yang perlu dikumpulkan ada di `screenshoot/PANDUAN_SCREENSHOT_PRAKTIKUM13.md`. Screenshot lama di folder `screenshoot` merupakan bukti Praktikum 10; jangan menggunakannya sebagai bukti pengujian Praktikum 13.
 
-Screenshot hasil aplikasi harus diambil setelah project dijalankan di XAMPP pada komputer praktikan. Jangan mengisi hasil pengujian, skor Lighthouse, waktu responden, atau status PASS/FAIL berdasarkan perkiraan.
 
-## 9. Catatan pengujian
-- Gunakan minimal 10 test case yang sesuai dengan fitur yang benar-benar tersedia.
-- Untuk fitur AJAX, uji AJ-01 sampai AJ-08 yang dijelaskan dalam panduan praktikum.
-- Periksa tab Console dan Network pada Developer Tools.
-- Audit minimal dua halaman dan catat angka aktual dari Network/Lighthouse.
-- Evaluasi usability dengan minimal tiga responden dan lima skenario tugas.
-- Jangan mencantumkan password, token sesi, atau data pribadi responden di screenshot/laporan.
-
-Panduan lebih rinci tersedia pada `dokumentasi/PANDUAN_PRAKTIKUM_13.md`.
